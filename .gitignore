@@ -1,0 +1,11 @@
+node_modules/
+.env
+npm-debug.log*
+*.log
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+frontend/dist/
+.local-postgres/
+.local-postgres.log
